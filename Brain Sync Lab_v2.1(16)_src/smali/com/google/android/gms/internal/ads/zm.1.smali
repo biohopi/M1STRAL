@@ -1,0 +1,225 @@
+.class public final Lcom/google/android/gms/internal/ads/zm;
+.super Lcom/google/android/gms/internal/ads/xm;
+.source "SourceFile"
+
+
+# instance fields
+.field public A:Ljava/lang/String;
+
+.field public B:I
+
+
+# virtual methods
+.method public final R()V
+    .locals 7
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/xm;->v:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget-boolean v1, p0, Lcom/google/android/gms/internal/ads/xm;->x:Z
+
+    if-nez v1, :cond_4
+
+    const/4 v1, 0x1
+
+    iput-boolean v1, p0, Lcom/google/android/gms/internal/ads/xm;->x:Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    :try_start_1
+    iget v2, p0, Lcom/google/android/gms/internal/ads/zm;->B:I
+
+    const/4 v3, 0x2
+
+    if-ne v2, v3, :cond_1
+
+    iget-object v2, p0, Lcom/google/android/gms/internal/ads/xm;->z:Lcom/google/android/gms/internal/ads/v6;
+
+    invoke-virtual {v2}, LT2/e;->t()Landroid/os/IInterface;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/google/android/gms/internal/ads/rc;
+
+    iget-object v3, p0, Lcom/google/android/gms/internal/ads/xm;->y:Lcom/google/android/gms/internal/ads/zc;
+
+    sget-object v4, Lcom/google/android/gms/internal/ads/L7;->xc:Lcom/google/android/gms/internal/ads/G7;
+
+    sget-object v5, Lx2/r;->d:Lx2/r;
+
+    iget-object v5, v5, Lx2/r;->c:Lcom/google/android/gms/internal/ads/J7;
+
+    invoke-virtual {v5, v4}, Lcom/google/android/gms/internal/ads/J7;->a(Lcom/google/android/gms/internal/ads/G7;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/Boolean;
+
+    invoke-virtual {v4}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_0
+
+    new-instance v4, Lcom/google/android/gms/internal/ads/wm;
+
+    iget-object v5, p0, Lcom/google/android/gms/internal/ads/xm;->u:Lcom/google/android/gms/internal/ads/Vd;
+
+    iget-object v6, p0, Lcom/google/android/gms/internal/ads/xm;->y:Lcom/google/android/gms/internal/ads/zc;
+
+    invoke-direct {v4, v5, v6}, Lcom/google/android/gms/internal/ads/wm;-><init>(Lcom/google/android/gms/internal/ads/Vd;Lcom/google/android/gms/internal/ads/zc;)V
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception v2
+
+    goto :goto_2
+
+    :cond_0
+    new-instance v4, Lcom/google/android/gms/internal/ads/vm;
+
+    invoke-direct {v4, p0}, Lcom/google/android/gms/internal/ads/vm;-><init>(Lcom/google/android/gms/internal/ads/xm;)V
+
+    :goto_0
+    invoke-interface {v2, v3, v4}, Lcom/google/android/gms/internal/ads/rc;->V0(Lcom/google/android/gms/internal/ads/zc;Lcom/google/android/gms/internal/ads/wc;)V
+
+    goto :goto_3
+
+    :cond_1
+    const/4 v3, 0x3
+
+    if-ne v2, v3, :cond_3
+
+    iget-object v2, p0, Lcom/google/android/gms/internal/ads/xm;->z:Lcom/google/android/gms/internal/ads/v6;
+
+    invoke-virtual {v2}, LT2/e;->t()Landroid/os/IInterface;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/google/android/gms/internal/ads/rc;
+
+    iget-object v3, p0, Lcom/google/android/gms/internal/ads/zm;->A:Ljava/lang/String;
+
+    sget-object v4, Lcom/google/android/gms/internal/ads/L7;->xc:Lcom/google/android/gms/internal/ads/G7;
+
+    sget-object v5, Lx2/r;->d:Lx2/r;
+
+    iget-object v5, v5, Lx2/r;->c:Lcom/google/android/gms/internal/ads/J7;
+
+    invoke-virtual {v5, v4}, Lcom/google/android/gms/internal/ads/J7;->a(Lcom/google/android/gms/internal/ads/G7;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/Boolean;
+
+    invoke-virtual {v4}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_2
+
+    new-instance v4, Lcom/google/android/gms/internal/ads/wm;
+
+    iget-object v5, p0, Lcom/google/android/gms/internal/ads/xm;->u:Lcom/google/android/gms/internal/ads/Vd;
+
+    iget-object v6, p0, Lcom/google/android/gms/internal/ads/xm;->y:Lcom/google/android/gms/internal/ads/zc;
+
+    invoke-direct {v4, v5, v6}, Lcom/google/android/gms/internal/ads/wm;-><init>(Lcom/google/android/gms/internal/ads/Vd;Lcom/google/android/gms/internal/ads/zc;)V
+
+    goto :goto_1
+
+    :cond_2
+    new-instance v4, Lcom/google/android/gms/internal/ads/vm;
+
+    invoke-direct {v4, p0}, Lcom/google/android/gms/internal/ads/vm;-><init>(Lcom/google/android/gms/internal/ads/xm;)V
+
+    :goto_1
+    invoke-interface {v2, v3, v4}, Lcom/google/android/gms/internal/ads/rc;->x0(Ljava/lang/String;Lcom/google/android/gms/internal/ads/wc;)V
+
+    goto :goto_3
+
+    :cond_3
+    iget-object v2, p0, Lcom/google/android/gms/internal/ads/xm;->u:Lcom/google/android/gms/internal/ads/Vd;
+
+    new-instance v3, Lcom/google/android/gms/internal/ads/Em;
+
+    invoke-direct {v3, v1}, Lcom/google/android/gms/internal/ads/jm;-><init>(I)V
+
+    invoke-virtual {v2, v3}, Lcom/google/android/gms/internal/ads/Vd;->c(Ljava/lang/Throwable;)Z
+    :try_end_1
+    .catch Landroid/os/RemoteException; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    goto :goto_3
+
+    :goto_2
+    :try_start_2
+    sget-object v3, Lw2/j;->B:Lw2/j;
+
+    iget-object v3, v3, Lw2/j;->g:Lcom/google/android/gms/internal/ads/Md;
+
+    const-string v4, "RemoteUrlAndCacheKeyClientTask.onConnected"
+
+    invoke-virtual {v3, v4, v2}, Lcom/google/android/gms/internal/ads/Md;->h(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    iget-object p0, p0, Lcom/google/android/gms/internal/ads/xm;->u:Lcom/google/android/gms/internal/ads/Vd;
+
+    new-instance v2, Lcom/google/android/gms/internal/ads/Em;
+
+    invoke-direct {v2, v1}, Lcom/google/android/gms/internal/ads/jm;-><init>(I)V
+
+    invoke-virtual {p0, v2}, Lcom/google/android/gms/internal/ads/Vd;->c(Ljava/lang/Throwable;)Z
+
+    goto :goto_3
+
+    :catchall_1
+    move-exception p0
+
+    goto :goto_4
+
+    :catch_0
+    iget-object p0, p0, Lcom/google/android/gms/internal/ads/xm;->u:Lcom/google/android/gms/internal/ads/Vd;
+
+    new-instance v2, Lcom/google/android/gms/internal/ads/Em;
+
+    invoke-direct {v2, v1}, Lcom/google/android/gms/internal/ads/jm;-><init>(I)V
+
+    invoke-virtual {p0, v2}, Lcom/google/android/gms/internal/ads/Vd;->c(Ljava/lang/Throwable;)Z
+
+    :cond_4
+    :goto_3
+    monitor-exit v0
+
+    return-void
+
+    :goto_4
+    monitor-exit v0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    throw p0
+.end method
+
+.method public final V(LQ2/b;)V
+    .locals 1
+
+    const-string p1, "Cannot connect to remote service, fallback to local instance."
+
+    invoke-static {p1}, LB2/m;->d(Ljava/lang/String;)V
+
+    new-instance p1, Lcom/google/android/gms/internal/ads/Em;
+
+    const/4 v0, 0x1
+
+    invoke-direct {p1, v0}, Lcom/google/android/gms/internal/ads/jm;-><init>(I)V
+
+    iget-object p0, p0, Lcom/google/android/gms/internal/ads/xm;->u:Lcom/google/android/gms/internal/ads/Vd;
+
+    invoke-virtual {p0, p1}, Lcom/google/android/gms/internal/ads/Vd;->c(Ljava/lang/Throwable;)Z
+
+    return-void
+.end method

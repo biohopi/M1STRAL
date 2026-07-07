@@ -1,0 +1,90 @@
+.class public final Lh1/a0;
+.super Lp4/i;
+.source "SourceFile"
+
+# interfaces
+.implements Lw4/e;
+
+
+# instance fields
+.field public final synthetic y:Lh1/f0;
+
+
+# direct methods
+.method public constructor <init>(Lh1/f0;Ln4/d;)V
+    .locals 0
+
+    iput-object p1, p0, Lh1/a0;->y:Lh1/f0;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p2}, Lp4/i;-><init>(ILn4/d;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final f(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, LH4/y;
+
+    check-cast p2, Ln4/d;
+
+    invoke-virtual {p0, p1, p2}, Lh1/a0;->j(Ljava/lang/Object;Ln4/d;)Ln4/d;
+
+    move-result-object p0
+
+    check-cast p0, Lh1/a0;
+
+    sget-object p1, Lj4/o;->a:Lj4/o;
+
+    invoke-virtual {p0, p1}, Lh1/a0;->l(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final j(Ljava/lang/Object;Ln4/d;)Ln4/d;
+    .locals 0
+
+    new-instance p1, Lh1/a0;
+
+    iget-object p0, p0, Lh1/a0;->y:Lh1/f0;
+
+    invoke-direct {p1, p0, p2}, Lh1/a0;-><init>(Lh1/f0;Ln4/d;)V
+
+    return-object p1
+.end method
+
+.method public final l(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    invoke-static {p1}, LF3/u0;->J(Ljava/lang/Object;)V
+
+    iget-object p0, p0, Lh1/a0;->y:Lh1/f0;
+
+    iget-object p0, p0, Lh1/f0;->i:Lj4/m;
+
+    invoke-virtual {p0}, Lj4/m;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lh1/m0;
+
+    sget-object p1, Lh1/m0;->b:Landroidx/datastore/core/NativeSharedCounter;
+
+    iget-wide v0, p0, Lh1/m0;->a:J
+
+    invoke-virtual {p1, v0, v1}, Landroidx/datastore/core/NativeSharedCounter;->nativeGetCounterValue(J)I
+
+    move-result p0
+
+    new-instance p1, Ljava/lang/Integer;
+
+    invoke-direct {p1, p0}, Ljava/lang/Integer;-><init>(I)V
+
+    return-object p1
+.end method

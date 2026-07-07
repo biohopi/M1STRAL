@@ -1,0 +1,53 @@
+.class public final Lcom/google/android/gms/internal/ads/th;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final c:Ljava/lang/String;
+
+.field public static final d:Ljava/lang/String;
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    const/16 v1, 0x24
+
+    invoke-static {v0, v1}, Ljava/lang/Integer;->toString(II)Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/google/android/gms/internal/ads/th;->c:Ljava/lang/String;
+
+    const/4 v0, 0x1
+
+    invoke-static {v0, v1}, Ljava/lang/Integer;->toString(II)Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/google/android/gms/internal/ads/th;->d:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public constructor <init>(ILjava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Lcom/google/android/gms/internal/ads/th;->a:Ljava/lang/String;
+
+    iput p1, p0, Lcom/google/android/gms/internal/ads/th;->b:I
+
+    return-void
+.end method

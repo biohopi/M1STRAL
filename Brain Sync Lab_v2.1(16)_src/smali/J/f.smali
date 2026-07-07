@@ -1,0 +1,35 @@
+.class public final LJ/f;
+.super LJ/C;
+.source "SourceFile"
+
+
+# static fields
+.field public static final c:LJ/f;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, LJ/f;
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x3
+
+    invoke-direct {v0, v1, v1, v2}, LJ/C;-><init>(III)V
+
+    sput-object v0, LJ/f;->c:LJ/f;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(LC/o;LZ4/E0;LI/F0;Lf3/b;)V
+    .locals 0
+
+    invoke-static {p3, p4}, LI/d;->B(LI/F0;Lf3/b;)V
+
+    return-void
+.end method
