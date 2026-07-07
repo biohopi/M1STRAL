@@ -1,0 +1,27 @@
+name: Unzip and Commit
+
+on:
+  workflow_dispatch:
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Unzip a.zip
+        run: |
+          unzip -o a.zip -d .
+          rm a.zip
+
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add .
+          git commit -m "Extract a.zip contents" || echo "No changes to commit"
+          git push
+          
